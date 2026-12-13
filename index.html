@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forge Fitness Hub | Strength, Conditioning &amp; Personal Training</title>
+  <meta name="description" content="Forge Fitness Hub — strength training, personal coaching, group HIIT classes, and open-gym memberships. Book your free trial session today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Vertical Floating Pill Dock (Desktop) -->
+  <nav class="vertical-floating-dock" aria-label="Quick Section Navigation">
+    <a href="#home" class="dock-item active" data-section="home" data-label="Home" aria-label="Home">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/></svg>
+    </a>
+    <a href="#about" class="dock-item" data-section="about" data-label="About Us" aria-label="About Us">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    </a>
+    <a href="#programs" class="dock-item" data-section="programs" data-label="Programs" aria-label="Training Programs">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5h11M6.5 17.5h11M4 9v6M20 9v6M2 10.5v3M22 10.5v3"/></svg>
+    </a>
+    <a href="#trainers" class="dock-item" data-section="trainers" data-label="Trainers" aria-label="Trainers">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="17" cy="9" r="3"/></svg>
+    </a>
+    <a href="#pricing" class="dock-item" data-section="pricing" data-label="Memberships" aria-label="Membership Plans">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+    </a>
+    <a href="#testimonials" class="dock-item" data-section="testimonials" data-label="Reviews" aria-label="Testimonials">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    </a>
+    <a href="#faq" class="dock-item" data-section="faq" data-label="FAQ" aria-label="FAQ">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    </a>
+    <a href="#free-trial" class="dock-item dock-badge-ff" data-section="free-trial" data-label="Free Trial" aria-label="Free Trial">
+      FF
+    </a>
+    <a href="#contact" class="dock-item" data-section="contact" data-label="Contact" aria-label="Contact">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    </a>
+  </nav>
+
+  <!-- Mobile Top Header -->
+  <header class="mobile-header">
+    <a href="#home" class="brand-pill">
+      <span class="brand-icon" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6.5 6.5h11M6.5 17.5h11M4 9v6M20 9v6M2 10.5v3M22 10.5v3"/>
+        </svg>
+      </span>
+      <span class="brand-name">Forge Fitness Hub</span>
+    </a>
+    <div class="mobile-actions">
+      <a href="#free-trial" class="btn btn-dark btn-sm">Free Trial</a>
+      <button
+        id="mobileMenuToggle"
+        class="icon-circle-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="sidebarOverlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+  <div class="app-layout">
+    <!-- Sticky Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-top">
+        <a href="#home" class="brand-pill brand-pill-full">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 6.5h11M6.5 17.5h11M4 9v6M20 9v6M2 10.5v3M22 10.5v3"/>
+            </svg>
+          </span>
+          <div>
+            <span class="brand-name">Forge Fitness Hub</span>
+            <span class="brand-tagline">Performance &amp; Strength</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="#home" class="nav-link active" data-section="home"><span class="nav-dot"></span>Home</a>
+          <a href="#about" class="nav-link" data-section="about"><span class="nav-dot"></span>About Us</a>
+          <a href="#programs" class="nav-link" data-section="programs"><span class="nav-dot"></span>Training Programs</a>
+          <a href="#trainers" class="nav-link" data-section="trainers"><span class="nav-dot"></span>Trainers</a>
+          <a href="#pricing" class="nav-link" data-section="pricing"><span class="nav-dot"></span>Membership Plans</a>
+          <a href="#testimonials" class="nav-link" data-section="testimonials"><span class="nav-dot"></span>Testimonials</a>
+          <a href="#faq" class="nav-link" data-section="faq"><span class="nav-dot"></span>FAQ</a>
+          <a href="#free-trial" class="nav-link" data-section="free-trial"><span class="nav-dot"></span>Free Trial</a>
+          <a href="#contact" class="nav-link" data-section="contact"><span class="nav-dot"></span>Contact</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-hours-card">
+          <strong>Club Hours</strong>
+          <p class="blank-line" aria-label="Weekday hours">[ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ]</p>
+          <p class="blank-line" aria-label="Weekend hours">[ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ]</p>
+        </div>
+        <a href="#free-trial" class="btn btn-dark btn-block">
+          <span>Start Free Trial</span>
+          <span class="arrow-badge" aria-hidden="true">&#8599;</span>
+        </a>
+        <button type="button" class="btn btn-whatsapp btn-block" data-whatsapp-trigger="general">
+          <span>Chat on WhatsApp</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Scrollable Content -->
+    <main class="main-content">
+      <!-- 1. Hero Section -->
+      <section id="home" class="section hero-section">
+        <div class="hero-banner">
+          <div class="hero-top-bar">
+            <span class="hero-status-pill">FORGE FITNESS HUB • OPEN TRAINING &amp; COACHING</span>
+            <div class="floating-pill-group">
+              <a href="#pricing" class="btn btn-white-sm">Join Now</a>
+            </div>
+          </div>
+
+          <div class="hero-center">
+            <h1>Build the Strongest Version of You</h1>
+            <p class="hero-lead">
+              Start your fitness journey with certified strength coaches, high-energy small-group sessions,
+              and modern strength equipment built for every level.
+            </p>
+            <div class="hero-cta-wrap">
+              <a href="#free-trial" class="btn btn-white-pill">
+                <span>Book Free Trial Pass</span>
+                <span class="arrow-circle" aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="#pricing" class="btn btn-glass-pill">
+                <span>View Membership Plans</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-subcards">
+            <div class="white-surface-card routine-card">
+              <div>
+                <h2>Find Your Ideal Routine</h2>
+                <p>
+                  Whether you are stepping under a barbell for the first time or chasing new personal records,
+                  our structured programs adapt to your schedule and recovery.
+                </p>
+              </div>
+              <div class="routine-stats-row">
+                <div class="stat-block">
+                  <strong>7+</strong>
+                  <span>Structured Programs</span>
+                </div>
+                <div class="avatar-stack">
+                  <span class="avatar-dot dot-navy">FF</span>
+                  <span class="avatar-dot dot-terracotta">PT</span>
+                  <span class="avatar-dot dot-sage">1:1</span>
+                  <a href="#programs" class="arrow-circle" aria-label="Explore programs">&#8599;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="slate-feature-card">
+              <div class="slate-card-top">
+                <div>
+                  <h3>Forge Performance Arena</h3>
+                  <p class="slate-hours">Hours: ____________________________</p>
+                </div>
+                <a href="#about" class="arrow-circle arrow-circle-light" aria-label="About facility">&#8599;</a>
+              </div>
+              <p class="slate-desc">
+                Climate-controlled strength and conditioning facility equipped with calibrated power racks,
+                turf conditioning lanes, cardio decks, and dedicated coaching zones.
+              </p>
+              <div class="slate-highlights-box">
+                <span><strong>Strength</strong> Equipment Zone</span>
+                <span><strong>Certified</strong> Coaching Staff</span>
+                <span><strong>Dedicated</strong> Cardio Deck</span>
+                <span><strong>Goal</strong> Progress Check-Ins</span>
+              </div>
+              <div class="slate-card-bottom">
+                <span class="brand-circle-dark">F</span>
+                <div class="slate-pill-actions">
+                  <a href="#pricing" class="slate-mini-pill">Plans</a>
+                  <a href="#contact" class="slate-mini-pill">Location</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Forge Fitness Hub -->
+      <section id="about" class="section">
+        <div class="section-header">
+          <span class="section-pill">ABOUT FORGE FITNESS HUB</span>
+          <h2>Engineered for Measurable Progress</h2>
+          <p>
+            Forge Fitness Hub blends open-gym independence with structured athletic coaching in a clean, welcoming environment.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="white-surface-card">
+            <span class="num-pill">01</span>
+            <h3>Mission &amp; Philosophy</h3>
+            <p>
+              Lasting strength and body recomposition come from progressive overload, sound movement mechanics,
+              and consistent accountability—never crash diets or random burnout workouts.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Progressive Overload</span>
+              <span class="chip">Form First</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card">
+            <span class="num-pill">02</span>
+            <h3>Facilities &amp; Equipment</h3>
+            <p>
+              Outfitted with power racks, calibrated plates, full dumbbell racks, conditioning turf,
+              rowing ergometers, air bikes, and full locker &amp; shower amenities.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Strength Zone</span>
+              <span class="chip">Conditioning Turf</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card">
+            <span class="num-pill">03</span>
+            <h3>Why Members Choose Forge</h3>
+            <p>
+              Well-maintained commercial equipment, uncrowded training lanes, attentive coaches,
+              and transparent month-to-month plans with zero hidden fees.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Zero Hidden Fees</span>
+              <span class="chip">All Levels</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Training Programs -->
+      <section id="programs" class="section">
+        <div class="section-header">
+          <span class="section-pill">TRAINING PROGRAMS</span>
+          <h2>Everything You Need Under One Roof</h2>
+          <p>
+            Flexible training tracks designed for beginners building habits and experienced lifters chasing peak performance.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-2">
+          <article class="white-surface-card program-card">
+            <div class="card-top-row">
+              <span class="num-pill">01</span>
+              <a href="#free-trial" class="arrow-circle" aria-label="Try Strength Training">&#8599;</a>
+            </div>
+            <h3>Strength Training</h3>
+            <p>
+              Barbell and compound-lift programming centered on squats, presses, deadlifts, and structured progressive overload cycles.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Barbell Mechanics</span>
+              <span class="chip">Progressive Cycles</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card program-card">
+            <div class="card-top-row">
+              <span class="num-pill">02</span>
+              <a href="#free-trial" class="arrow-circle" aria-label="Try Weight Loss">&#8599;</a>
+            </div>
+            <h3>Weight Loss</h3>
+            <p>
+              Full-body resistance training paired with metabolic conditioning and sustainable habit tracking to reduce body fat while keeping lean muscle.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Metabolic Conditioning</span>
+              <span class="chip">Habit Coaching</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card program-card">
+            <div class="card-top-row">
+              <span class="num-pill">03</span>
+              <a href="#free-trial" class="arrow-circle" aria-label="Try Muscle Building">&#8599;</a>
+            </div>
+            <h3>Muscle Building</h3>
+            <p>
+              Targeted hypertrophy volume, tempo execution, and balanced upper/lower or push/pull/legs splits engineered for measurable lean mass gains.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Hypertrophy</span>
+              <span class="chip">Custom Splits</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card program-card">
+            <div class="card-top-row">
+              <span class="num-pill">04</span>
+              <a href="#free-trial" class="arrow-circle" aria-label="Try Personal Training">&#8599;</a>
+            </div>
+            <h3>Personal Training</h3>
+            <p>
+              Dedicated 1-on-1 coaching tailored to your body, schedule, and fitness level with individualized programming and weekly progress check-ins.
+            </p>
+            <div class="chip-row">
+              <span class="chip">1-on-1 Coaching</span>
+              <span class="chip">Custom Plan</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card program-card">
+            <div class="card-top-row">
+              <span class="num-pill">05</span>
+              <a href="#free-trial" class="arrow-circle" aria-label="Try Cardio Training">&#8599;</a>
+            </div>
+            <h3>Cardio Training</h3>
+            <p>
+              Heart-rate zone intervals and steady-state endurance workouts using rowers, air bikes, ski ergs, and treadmills to boost stamina and recovery.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Zone-2 &amp; Intervals</span>
+              <span class="chip">Endurance</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card program-card">
+            <div class="card-top-row">
+              <span class="num-pill">06</span>
+              <a href="#free-trial" class="arrow-circle" aria-label="Try Functional Fitness">&#8599;</a>
+            </div>
+            <h3>Functional Fitness</h3>
+            <p>
+              Multi-planar turf and rig training combining kettlebells, weighted sleds, rotational core work, and joint mobility for real-world resilience.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Turf &amp; Sleds</span>
+              <span class="chip">Mobility &amp; Core</span>
+            </div>
+          </article>
+
+          <article class="white-surface-card program-card full-span-2">
+            <div class="card-top-row">
+              <span class="num-pill">07</span>
+              <a href="#free-trial" class="arrow-circle" aria-label="Try Group Fitness Classes">&#8599;</a>
+            </div>
+            <h3>Group Fitness Classes</h3>
+            <p>
+              Coach-led HIIT, strength circuits, mobility, and conditioning sessions scaled to every ability level so you get small-group attention with community energy.
+            </p>
+            <div class="chip-row">
+              <span class="chip">HIIT &amp; Burn</span>
+              <span class="chip">Coach-Led</span>
+              <span class="chip">All Levels Scaled</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Coaching Team (Blank Fields Ready to Fill) -->
+      <section id="trainers" class="section">
+        <div class="section-header">
+          <span class="section-pill">COACHING TEAM</span>
+          <h2>Meet Your Coaches</h2>
+          <p>
+            Certified strength and conditioning specialists focused on safe technique, smart progression, and long-term consistency.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="white-surface-card trainer-card">
+            <div class="trainer-top">
+              <div class="avatar-dot dot-navy lg" aria-hidden="true">—</div>
+              <span class="chip">Strength &amp; Conditioning</span>
+            </div>
+            <h3 class="blank-slot" aria-label="Coach 1 Name">______________________</h3>
+            <p class="trainer-exp">Experience: _______________</p>
+            <p>
+              Specializes in barbell mechanics, beginner-to-intermediate strength progressions, and injury-resilient programming.
+            </p>
+          </article>
+
+          <article class="white-surface-card trainer-card">
+            <div class="trainer-top">
+              <div class="avatar-dot dot-terracotta lg" aria-hidden="true">—</div>
+              <span class="chip">Fat Loss &amp; Group Classes</span>
+            </div>
+            <h3 class="blank-slot" aria-label="Coach 2 Name">______________________</h3>
+            <p class="trainer-exp">Experience: _______________</p>
+            <p>
+              Leads high-energy metabolic conditioning classes and sustainable body recomposition routines tailored to busy schedules.
+            </p>
+          </article>
+
+          <article class="white-surface-card trainer-card">
+            <div class="trainer-top">
+              <div class="avatar-dot dot-sage lg" aria-hidden="true">—</div>
+              <span class="chip">Hypertrophy &amp; Mobility</span>
+            </div>
+            <h3 class="blank-slot" aria-label="Coach 3 Name">______________________</h3>
+            <p class="trainer-exp">Experience: _______________</p>
+            <p>
+              Focuses on hypertrophy splits, athletic turf conditioning, and joint mobility for balanced, pain-free movement.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Membership / Pricing -->
+      <section id="pricing" class="section">
+        <div class="section-header">
+          <span class="section-pill">SIMPLE PLANS</span>
+          <h2>Transparent Monthly Memberships</h2>
+          <p>
+            No hidden initiation fees. Pause or upgrade anytime.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-3 pricing-grid">
+          <article class="white-surface-card pricing-card">
+            <div>
+              <span class="plan-label">Starter</span>
+              <div class="price-row">
+                <span class="price">$39</span>
+                <span class="period">/mo</span>
+              </div>
+              <p class="plan-desc">
+                Full open-gym floor access, locker rooms, and complimentary initial fitness assessment.
+              </p>
+              <ul class="feature-list">
+                <li>Full open-gym strength &amp; cardio access</li>
+                <li>Locker room &amp; shower amenities</li>
+                <li>Complimentary initial fitness assessment</li>
+                <li>Standard daily gym hours access</li>
+              </ul>
+            </div>
+            <a href="#free-trial" class="btn btn-pill-outline btn-block select-plan-btn" data-plan="Starter ($39/month)">
+              Select Starter &amp; Book Trial
+            </a>
+          </article>
+
+          <article class="white-surface-card pricing-card featured-sky">
+            <div>
+              <div class="plan-header-row">
+                <span class="plan-label">Pro Unlimited</span>
+                <span class="popular-pill">Most Popular</span>
+              </div>
+              <div class="price-row">
+                <span class="price">$69</span>
+                <span class="period">/mo</span>
+              </div>
+              <p class="plan-desc">
+                Unlimited open-gym access plus all weekly group fitness classes and monthly coach check-ins.
+              </p>
+              <ul class="feature-list">
+                <li>Everything included in Starter</li>
+                <li>Unlimited weekly Group Fitness classes</li>
+                <li>Monthly goal &amp; progress check-ins</li>
+                <li>Priority class booking privileges</li>
+              </ul>
+            </div>
+            <a href="#free-trial" class="btn btn-dark btn-block select-plan-btn" data-plan="Pro Unlimited ($69/month)">
+              Select Pro &amp; Book Trial
+            </a>
+          </article>
+
+          <article class="white-surface-card pricing-card">
+            <div>
+              <span class="plan-label">Elite Coaching</span>
+              <div class="price-row">
+                <span class="price">$129</span>
+                <span class="period">/mo</span>
+              </div>
+              <p class="plan-desc">
+                Everything in Pro Unlimited plus dedicated private 1-on-1 personal training sessions every month.
+              </p>
+              <ul class="feature-list">
+                <li>Everything included in Pro Unlimited</li>
+                <li>Dedicated 1-on-1 Personal Training sessions</li>
+                <li>Custom training &amp; habit roadmap</li>
+                <li>Weekly coach form &amp; progress reviews</li>
+              </ul>
+            </div>
+            <a href="#free-trial" class="btn btn-pill-outline btn-block select-plan-btn" data-plan="Elite Coaching ($129/month)">
+              Select Elite &amp; Book Trial
+            </a>
+          </article>
+        </div>
+
+        <div class="white-surface-card table-card">
+          <h3>Compare Membership Tiers</h3>
+          <div class="table-wrapper">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Included Benefits</th>
+                  <th>Starter ($39/mo)</th>
+                  <th>Pro Unlimited ($69/mo)</th>
+                  <th>Elite Coaching ($129/mo)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Open Gym, Racks &amp; Cardio Deck</td>
+                  <td>Included</td>
+                  <td>Included</td>
+                  <td>Included</td>
+                </tr>
+                <tr>
+                  <td>Weekly Group Fitness Classes</td>
+                  <td>Drop-in option</td>
+                  <td>Unlimited</td>
+                  <td>Unlimited</td>
+                </tr>
+                <tr>
+                  <td>Fitness Assessment &amp; Check-Ins</td>
+                  <td>Initial assessment</td>
+                  <td>Monthly check-ins</td>
+                  <td>Weekly check-ins</td>
+                </tr>
+                <tr>
+                  <td>1-on-1 Personal Training</td>
+                  <td>Optional add-on</td>
+                  <td>Optional add-on</td>
+                  <td>Included</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Testimonials (Anonymous / Blank Member Details) -->
+      <section id="testimonials" class="section">
+        <div class="section-header">
+          <span class="section-pill">MEMBER STORIES</span>
+          <h2>Member Testimonials</h2>
+          <p>
+            Experiences shared by members training across our open-gym, group class, and personal coaching programs.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="white-surface-card testimonial-card">
+            <div>
+              <div class="star-row" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote">
+                “Spotless training floor, well-organized squat racks, and supportive coaches who walked me through proper barbell form right from my first free trial session.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <span class="avatar-dot dot-navy" aria-hidden="true">—</span>
+              <div>
+                <strong>__________________</strong>
+                <span>Pro Unlimited Member</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="white-surface-card testimonial-card">
+            <div>
+              <div class="star-row" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote">
+                “Having a structured strength and conditioning plan built around my weekly schedule kept me consistent and helped me hit personal bests safely.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <span class="avatar-dot dot-terracotta" aria-hidden="true">—</span>
+              <div>
+                <strong>__________________</strong>
+                <span>Elite Coaching Member</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="white-surface-card testimonial-card">
+            <div>
+              <div class="star-row" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote">
+                “Transparent monthly pricing with zero pushy sales tactics and all the strength and cardio equipment needed for serious training.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <span class="avatar-dot dot-sage" aria-hidden="true">—</span>
+              <div>
+                <strong>__________________</strong>
+                <span>Starter Member</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. FAQ Section -->
+      <section id="faq" class="section">
+        <div class="section-header">
+          <span class="section-pill">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers about memberships, classes, free trials, and club policies.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="white-surface-card faq-item" open>
+            <summary>How does the Free Trial work?</summary>
+            <p>
+              Complete the registration form below with your preferred program, membership tier, and visit date.
+              You can confirm your pass directly on the page or forward your registration details via WhatsApp.
+            </p>
+          </details>
+
+          <details class="white-surface-card faq-item">
+            <summary>What is included in Starter ($39), Pro Unlimited ($69), and Elite Coaching ($129)?</summary>
+            <p>
+              Starter ($39/month) includes full open-gym and cardio access plus an initial fitness assessment.
+              Pro Unlimited ($69/month) adds unlimited weekly group fitness classes and monthly check-ins.
+              Elite Coaching ($129/month) includes dedicated 1-on-1 personal training sessions and custom programming.
+            </p>
+          </details>
+
+          <details class="white-surface-card faq-item">
+            <summary>Are classes and personal training suitable for beginners?</summary>
+            <p>
+              Yes. Every group class and personal training session is scaled to your current fitness level,
+              mobility, and experience so you progress safely and confidently.
+            </p>
+          </details>
+
+          <details class="white-surface-card faq-item">
+            <summary>What are the gym opening hours?</summary>
+            <p>
+              Hours: ____________________________________________________
+            </p>
+          </details>
+
+          <details class="white-surface-card faq-item">
+            <summary>What is your cancellation or pause policy?</summary>
+            <p>
+              Policy: ____________________________________________________
+            </p>
+          </details>
+
+          <details class="white-surface-card faq-item">
+            <summary>What facilities and amenities are provided?</summary>
+            <p>
+              Members have access to free weights, squat racks, cardio machines, functional turf lanes, locker rooms,
+              and shower facilities.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. Free Trial Registration Form Section -->
+      <section id="free-trial" class="section">
+        <div class="section-header">
+          <span class="section-pill">FREE TRIAL REGISTRATION</span>
+          <h2>Reserve Your Free Trial</h2>
+          <p>
+            Complete the form below to register your pass—or send your booking details directly via WhatsApp.
+          </p>
+        </div>
+
+        <div class="white-surface-card form-card">
+          <form id="freeTrialForm" novalidate>
+            <div class="hp-field" aria-hidden="true">
+              <label for="trialWebsite">Website</label>
+              <input type="text" id="trialWebsite" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="trialFullName">Full Name *</label>
+                <input type="text" id="trialFullName" name="fullName" placeholder="Enter your full name" required />
+                <span class="field-error-msg" id="err-trialFullName"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="trialEmail">Email Address *</label>
+                <input type="email" id="trialEmail" name="email" placeholder="Enter your email address" required />
+                <span class="field-error-msg" id="err-trialEmail"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="trialPhone">Phone / WhatsApp Number *</label>
+                <input type="tel" id="trialPhone" name="phone" placeholder="Enter your phone number" required />
+                <span class="field-error-msg" id="err-trialPhone"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="trialProgram">Interested Training Program *</label>
+                <select id="trialProgram" name="program" required>
+                  <option value="">Select a training program</option>
+                  <option value="Strength Training">Strength Training</option>
+                  <option value="Weight Loss">Weight Loss</option>
+                  <option value="Muscle Building">Muscle Building</option>
+                  <option value="Personal Training">Personal Training</option>
+                  <option value="Cardio Training">Cardio Training</option>
+                  <option value="Functional Fitness">Functional Fitness</option>
+                  <option value="Group Fitness Classes">Group Fitness Classes</option>
+                </select>
+                <span class="field-error-msg" id="err-trialProgram"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="trialPlan">Preferred Membership Plan *</label>
+                <select id="trialPlan" name="plan" required>
+                  <option value="">Select a membership plan</option>
+                  <option value="Starter ($39/month)">Starter – $39/month</option>
+                  <option value="Pro Unlimited ($69/month)">Pro Unlimited – $69/month</option>
+                  <option value="Elite Coaching ($129/month)">Elite Coaching – $129/month</option>
+                </select>
+                <span class="field-error-msg" id="err-trialPlan"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="trialDate">Preferred Start Date *</label>
+                <input type="date" id="trialDate" name="visitDate" required />
+                <span class="field-error-msg" id="err-trialDate"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="trialTime">Preferred Time Window</label>
+                <select id="trialTime" name="visitTime">
+                  <option value="Morning">Morning</option>
+                  <option value="Afternoon">Afternoon</option>
+                  <option value="Evening">Evening</option>
+                  <option value="Weekend">Weekend</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="trialExperience">Current Experience Level</label>
+                <select id="trialExperience" name="experience">
+                  <option value="Beginner">Beginner</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="trialMessage">Goals or Notes (Optional)</label>
+                <textarea
+                  id="trialMessage"
+                  name="message"
+                  rows="3"
+                  placeholder="Share your fitness goals or any questions"
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-dark" id="trialSubmitBtn">
+                Confirm Free Trial Registration
+              </button>
+              <button type="button" class="btn btn-whatsapp" id="trialWhatsAppBtn">
+                Send Registration via WhatsApp
+              </button>
+            </div>
+            <div id="trialStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 9. Contact Section (Blank Club Details Ready to Fill) -->
+      <section id="contact" class="section">
+        <div class="section-header">
+          <span class="section-pill">CONTACT &amp; LOCATION</span>
+          <h2>Get In Touch With Forge Fitness Hub</h2>
+          <p>Questions about memberships, personal training, or scheduling? Send us a message below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="white-surface-card form-card">
+            <h3>Send a Message</h3>
+            <form id="contactForm" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="contactWebsite">Website</label>
+                <input type="text" id="contactWebsite" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="contactFullName">Full Name *</label>
+                  <input type="text" id="contactFullName" name="fullName" placeholder="Enter your full name" required />
+                  <span class="field-error-msg" id="err-contactFullName"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail">Email Address *</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="Enter your email address" required />
+                  <span class="field-error-msg" id="err-contactEmail"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactPhone">Phone Number *</label>
+                  <input type="tel" id="contactPhone" name="phone" placeholder="Enter your phone number" required />
+                  <span class="field-error-msg" id="err-contactPhone"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject">Subject *</label>
+                  <input type="text" id="contactSubject" name="subject" placeholder="Membership, Classes, Coaching..." required />
+                  <span class="field-error-msg" id="err-contactSubject"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="contactMessage">Message *</label>
+                  <textarea
+                    id="contactMessage"
+                    name="message"
+                    rows="4"
+                    placeholder="How can our team help you?"
+                    required
+                  ></textarea>
+                  <span class="field-error-msg" id="err-contactMessage"></span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-dark" id="contactSubmitBtn">
+                  Send Message
+                </button>
+                <button type="button" class="btn btn-whatsapp" id="contactWhatsAppBtn">
+                  Chat on WhatsApp
+                </button>
+              </div>
+              <div id="contactStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <aside class="white-surface-card contact-info-card">
+            <h3>Contact Info</h3>
+            <ul class="info-list">
+              <li>
+                <strong>Phone</strong>
+                <span class="blank-line">____________________________</span>
+              </li>
+              <li>
+                <strong>WhatsApp</strong>
+                <span class="blank-line">____________________________</span>
+              </li>
+              <li>
+                <strong>Email</strong>
+                <span class="blank-line">____________________________</span>
+              </li>
+              <li>
+                <strong>Hours</strong>
+                <span class="blank-line">____________________________</span>
+              </li>
+            </ul>
+
+            <h3>Location</h3>
+            <p class="location-text">
+              ___________________________________________<br />
+              ___________________________________________
+            </p>
+
+            <div class="social-links">
+              <a href="#contact" class="chip">Instagram</a>
+              <a href="#contact" class="chip">Facebook</a>
+              <a href="#contact" class="chip">YouTube</a>
+              <button type="button" class="chip chip-btn" data-whatsapp-trigger="general">WhatsApp</button>
+            </div>
+
+            <div class="map-placeholder">
+              <strong>Location Map</strong>
+              <p>Embed your Google Maps iframe here once your address is added.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="currentYear"></span> Forge Fitness Hub. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#programs">Programs</a>
+          <a href="#pricing">Memberships</a>
+          <a href="#free-trial">Free Trial</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <button
+    type="button"
+    class="whatsapp-float"
+    data-whatsapp-trigger="general"
+    aria-label="Chat with Forge Fitness Hub on WhatsApp"
+  >
+    <svg width="22" height="22" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.04 3C8.86 3 3.04 8.82 3.04 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.93 12.93 0 0 0 16.04 29C23.22 29 29.04 23.18 29.04 16S23.22 3 16.04 3zm0 23.62c-2.02 0-4-.54-5.73-1.57l-.41-.24-3.96 1.04 1.06-3.86-.27-.4A10.58 10.58 0 0 1 5.42 16c0-5.86 4.76-10.62 10.62-10.62 5.85 0 10.62 4.76 10.62 10.62 0 5.85-4.77 10.62-10.62 10.62zm5.82-7.95c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.51-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.99-2.37-.26-.62-.53-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.48 4.84.77.33 1.37.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/>
+    </svg>
+    <span>WhatsApp Us</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
